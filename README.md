@@ -6,12 +6,12 @@ Because You cannot Trust Commerical VPN 100% Having Your Own VPN is More Secure 
 Requirements needed to setup VPN 
 
 Globaly accessible IP address
-A router that supports Port forwarding
-Raspberry Pi 3 or newer
-microUSB (RPi 3) or USB-C (RPi 4) power supply
-microSD card (8GB or bigger, at least Class 4)
-Ethernet cable
-microSD USB card reader
+   1. A router that supports Port forwarding
+   2. Raspberry Pi 3 or newer
+   3. microUSB (RPi 3) or USB-C (RPi 4) power supply
+   4. microSD card (8GB or bigger, at least Class 4)
+   5. Ethernet cable
+   6. microSD USB card reader
 (optional) microHDMI (RPi 4) or HDMI (RPi 3) to HDMI cable
 
 Step 1: 
